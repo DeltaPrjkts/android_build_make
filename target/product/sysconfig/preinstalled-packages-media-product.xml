@@ -16,7 +16,7 @@
 <!-- Allowlist for system packages included in media_product.mk -->
 <config>
     <!--  Default WebView provider (webview)  -->
-    <install-in-user-type package="com.android.webview">
+    <install-in-user-type package="app.vanadium.webview">
         <install-in user-type="SYSTEM" />
         <install-in user-type="FULL" />
         <install-in user-type="PROFILE" />
